@@ -5,7 +5,7 @@ Everyone loves a good list, here Spectrum is offering different styles for lists
 ## Subway
 
 ```
-classname: list-subway
+cssclass: list-subway
 ```
 
 ![]( https://imgur.com/s3D9NNy.png)
@@ -13,7 +13,7 @@ classname: list-subway
 ## Lines
 
 ```
-classname: list-lines
+cssclass: list-lines
 ```
 
 ![](https://imgur.com/880EjgX.png)
@@ -21,7 +21,7 @@ classname: list-lines
 ## Indent Color
 
 ```
-classname: list-indent-color
+cssclass: list-indent-color
 ```
 
 ![](https://imgur.com/kcpikmO.png)
